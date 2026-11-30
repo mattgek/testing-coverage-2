@@ -24,3 +24,8 @@ export function slugify(str) {
 export function countWords(str) {
   return str.trim().split(/\s+/).filter(Boolean).length;
 }
+
+export function minify(str) {
+  if (!str) return "";
+  return str.trim().toLowerCase();
+}
