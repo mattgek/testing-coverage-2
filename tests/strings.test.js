@@ -1,4 +1,3 @@
-import { describe, it, expect } from 'jest';
 import { isString, isNotString, isEmptyString } from '../src/strings.js';
 
 describe('isString', () => {
