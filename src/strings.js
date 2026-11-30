@@ -7,6 +7,8 @@ export function reverse(str) {
   return str.split("").reverse().join("");
 }
 
+
+// some other changes to genenrate an old report due to old commits
 export function truncate(str, maxLength) {
   if (str.length <= maxLength) return str;
   return str.slice(0, maxLength) + "...";
