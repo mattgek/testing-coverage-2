@@ -21,6 +21,7 @@ export function slugify(str) {
     .replace(/^-+|-+$/g, "");
 }
 
+// some other changes to genenrate an old report due to old commits
 export function countWords(str) {
   return str.trim().split(/\s+/).filter(Boolean).length;
 }
