@@ -1,4 +1,10 @@
-import { capitalize, reverse } from "../src/strings.js";
+import {
+  capitalize,
+  reverse,
+  truncate,
+  slugify,
+  countWords,
+} from "../src/strings.js";
 
 describe("strings", () => {
   test("capitalize", () => {
