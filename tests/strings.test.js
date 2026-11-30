@@ -6,7 +6,7 @@ describe("strings", () => {
     expect(capitalize("hello")).toBe("Hello");
   });
 
-  // test
+  // test 2
   test("reverse", () => {
     expect(reverse("abc")).toBe("cba");
   });
