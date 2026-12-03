@@ -24,24 +24,26 @@ jobs:
           name: coverage
           path: coverage/
 
-  # upload-coverage:
-  #   needs: test
-  #   if: github.event_name == 'push'
-  #   runs-on: ubuntu-latest
-  #   permissions:
-  #     id-token: write # required for upload
-  #     contents: read # required for upload
-  #   steps:
-  #     - uses: actions/checkout@v4
-  #       with:
-  #         persist-credentials: false
+  upload-coverage:
+    needs: test
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write # required for upload
+      contents: read # required for upload
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
-  #     - uses: actions/download-artifact@v4
-  #       with:
-  #         name: coverage
-  #         path: coverage
+      - uses: actions/download-artifact@v4
+        with:
+          name: coverage
+          path: coverage
 
-  #     - name: Upload coverage to Aikido
-  #       uses: AikidoSec/code-coverage-github-action@v2.1.1
-  #       with:
-  #         file-paths: coverage/lcov.info
+      - name: Upload coverage to Aikido
+        uses: AikidoSec/code-coverage-github-action@v2.1.1
+        with:
+          file-paths: coverage/lcov.info
+        env:
+          DEVELOPMENT: true
