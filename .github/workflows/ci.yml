@@ -45,3 +45,5 @@ jobs:
         uses: AikidoSec/code-coverage-github-action@v2.1.1
         with:
           file-paths: coverage/lcov.info
+        env:
+          DEVELOPMENT: true
