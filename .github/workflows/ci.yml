@@ -41,6 +41,7 @@ jobs:
           name: coverage
           path: coverage
 
+
       - name: Upload coverage to Aikido
         uses: AikidoSec/code-coverage-github-action@v2.1.1
         with:
